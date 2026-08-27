@@ -1,0 +1,14 @@
+{
+  "vix_regime": 0.75,
+  "ema_cross": 1.075,
+  "pcr": 0.75,
+  "oi_score": 0.65,
+  "iv_rank": 0.45,
+  "mtf_alignment": 1.15,
+  "anti_spoof": 0.575,
+  "gex": 0.55,
+  "learning_rate": 0.05,
+  "total_updates": 9,
+  "last_updated": "2026-08-27 10:30:37",
+  "version": "1.0"
+}

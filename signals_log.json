@@ -1,0 +1,13 @@
+[
+  {
+    "regime": "BULLISH_TRENDING",
+    "confluence": 80.0,
+    "strategy": "NO_TRADE",
+    "risk": 9000.0,
+    "timestamp": "2026-08-17T09:18:36.098817",
+    "spot": 24290.94921875,
+    "vix": 11.645000457763672,
+    "dte_days": 3,
+    "trade_allowed": true
+  }
+]

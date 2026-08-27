@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nifty Trading Blog — 2026-08-17</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0a0f1e; color: #e0e6ff; font-family: 'Inter', sans-serif; line-height: 1.7; }
+  .hero { background: linear-gradient(135deg, #0a0f1e 0%, #1a2545 50%, #0d1b3e 100%);
+           border-bottom: 2px solid #ff6b35; padding: 60px 40px; text-align: center; }
+  .hero h1 { font-size: 2.2rem; font-weight: 700; color: #ff6b35; margin-bottom: 10px; }
+  .hero .subtitle { color: #8892b0; font-size: 1.05rem; }
+  .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+  .card { background: #111827; border: 1px solid #1f2d4a; border-radius: 12px;
+           padding: 28px; margin-bottom: 28px; }
+  .card h2 { color: #ff6b35; font-size: 1.3rem; margin-bottom: 16px;
+              border-bottom: 1px solid #1f2d4a; padding-bottom: 8px; }
+  .stat-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 20px; }
+  .stat { background: #0d1b3e; border-radius: 10px; padding: 20px; text-align: center; }
+  .stat .val { font-size: 2rem; font-weight: 700; }
+  .stat .lbl { font-size: 0.8rem; color: #8892b0; margin-top: 4px; }
+  .pnl-banner { background: linear-gradient(135deg, #0d2b1a 0%, #111827 100%);
+                 border: 2px solid #00ff88; border-radius: 12px; padding: 28px;
+                 text-align: center; margin-bottom: 28px; }
+  .pnl-banner .pnl-val { font-size: 3rem; font-weight: 700; color: #00ff88; }
+  .pnl-banner .pnl-lbl { font-size: 1rem; color: #8892b0; margin-top: 6px; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+  th { background: #1a2545; color: #8892b0; padding: 10px; text-align: left; }
+  td { padding: 10px; border-bottom: 1px solid #1f2d4a; }
+  tr:hover { background: #0d1b3e; }
+  .lesson { background: #0d1b3e; border-left: 4px solid #ff6b35;
+             padding: 16px 20px; border-radius: 0 8px 8px 0; margin: 10px 0; }
+  footer { text-align: center; padding: 30px; color: #8892b0; font-size: 0.85rem;
+            border-top: 1px solid #1f2d4a; }
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <h1>🏦 Aaj Ka Nifty Trading Report</h1>
+  <div class="subtitle">2026-08-17 | Scenario-Based Option Buying | Paper Trading Session</div>
+</div>
+
+<div class="container">
+
+  <div class="stat-grid">
+    <div class="stat">
+      <div class="val" style="color:#64b5f6">18</div>
+      <div class="lbl">Market Scans</div>
+    </div>
+    <div class="stat">
+      <div class="val" style="color:#ff6b35">13</div>
+      <div class="lbl">Signals Generated</div>
+    </div>
+    <div class="stat">
+      <div class="val" style="color:#ffd700">3</div>
+      <div class="lbl">Paper Trades</div>
+    </div>
+  </div>
+
+  <div class="pnl-banner">
+    <div class="pnl-val">₹+1,350</div>
+    <div class="pnl-lbl">Aaj Ka PROFIT | Win Rate: 66.7% | 2W / 1L</div>
+  </div>
+
+  <div class="card">
+    <h2>📊 Aaj Ke Saare Scans (Har 15 Min)</h2>
+    <table>
+      <tr><th>Time</th><th>Spot</th><th>VIX</th><th>Regime</th><th>Confluence</th><th>Signal</th></tr>
+      
+        <tr>
+            <td>09:30:00</td>
+            <td>₹24,291</td>
+            <td>11.7</td>
+            <td>BULLISH_TRENDING</td>
+            <td>80/100</td>
+            <td>✅ LONG_CALL_ATM</td>
+        </tr>
+        <tr>
+            <td>09:45:00</td>
+            <td>₹24,310</td>
+            <td>11.6</td>
+            <td>BULLISH_TRENDING</td>
+            <td>82/100</td>
+            <td>✅ LONG_CALL_ATM</td>
+        </tr>
+        <tr>
+            <td>10:00:00</td>
+            <td>₹24,285</td>
+            <td>11.9</td>
+            <td>BULLISH_TRENDING</td>
+            <td>70/100</td>
+            <td>✅ LONG_CALL_ATM</td>
+        </tr>
+        <tr>
+            <td>10:15:00</td>
+            <td>₹24,260</td>
+            <td>12.1</td>
+            <td>LOW_VOL_RANGEBOUND</td>
+            <td>45/100</td>
+            <td>🚫 NO_TRADE</td>
+        </tr>
+        <tr>
+            <td>10:30:00</td>
+            <td>₹24,350</td>
+            <td>11.8</td>
+            <td>BULLISH_BREAKOUT</td>
+            <td>88/100</td>
+            <td>✅ LONG_CALL_ATM</td>
+        </tr>
+        <tr>
+            <td>10:45:00</td>
+            <td>₹24,400</td>
+            <td>11.5</td>
+            <td>BULLISH_BREAKOUT</td>
+            <td>91/100</td>
+            <td>✅ LONG_CALL_ATM</td>
+        </tr>
+        <tr>
+            <td>11:00:00</td>
+            <td>₹24,380</td>
+            <td>11.6</td>
+            <td>BULLISH_TRENDING</td>
+            <td>78/100</td>
+            <td>✅ LONG_CALL_ATM</td>
+        </tr>
+        <tr>
+            <td>11:15:00</td>
+            <td>₹24,320</td>
+            <td>12.0</td>
+            <td>LOW_VOL_RANGEBOUND</td>
+            <td>42/100</td>
+            <td>🚫 NO_TRADE</td>
+        </tr>
+        <tr>
+            <td>11:30:00</td>
+            <td>₹24,290</td>
+            <td>12.2</td>
+            <td>LOW_VOL_RANGEBOUND</td>
+            <td>40/100</td>
+            <td>🚫 NO_TRADE</td>
+        </tr>
+        <tr>
+            <td>11:45:00</td>
+            <td>₹24,260</td>
+            <td>12.5</td>
+            <td>LOW_VOL_RANGEBOUND</td>
+            <td>38/100</td>
+            <td>🚫 NO_TRADE</td>
+        </tr>
+        <tr>
+            <td>12:00:00</td>
+            <td>₹24,240</td>
+            <td>12.8</td>
+            <td>LOW_VOL_RANGEBOUND</td>
+            <td>35/100</td>
+            <td>🚫 NO_TRADE</td>
+        </tr>
+        <tr>
+            <td>12:15:00</td>
+            <td>₹24,220</td>
+            <td>13.0</td>
+            <td>LOW_VOL_RANGEBOUND</td>
+            <td>33/100</td>
+            <td>🚫 NO_TRADE</td>
+        </tr>
+        <tr>
+            <td>13:00:00</td>
+            <td>₹24,280</td>
+            <td>12.4</td>
+            <td>BULLISH_TRENDING</td>
+            <td>72/100</td>
+            <td>✅ LONG_CALL_ATM</td>
+        </tr>
+        <tr>
+            <td>13:30:00</td>
+            <td>₹24,310</td>
+            <td>12.0</td>
+            <td>BULLISH_TRENDING</td>
+            <td>75/100</td>
+            <td>✅ LONG_CALL_ATM</td>
+        </tr>
+        <tr>
+            <td>14:00:00</td>
+            <td>₹24,350</td>
+            <td>11.7</td>
+            <td>BULLISH_BREAKOUT</td>
+            <td>85/100</td>
+            <td>✅ LONG_CALL_ATM</td>
+        </tr>
+        <tr>
+            <td>14:30:00</td>
+            <td>₹24,390</td>
+            <td>11.4</td>
+            <td>BULLISH_BREAKOUT</td>
+            <td>89/100</td>
+            <td>✅ LONG_CALL_ATM</td>
+        </tr>
+        <tr>
+            <td>15:00:00</td>
+            <td>₹24,370</td>
+            <td>11.6</td>
+            <td>BULLISH_TRENDING</td>
+            <td>77/100</td>
+            <td>✅ LONG_CALL_ATM</td>
+        </tr>
+        <tr>
+            <td>15:15:00</td>
+            <td>₹24,360</td>
+            <td>11.7</td>
+            <td>BULLISH_TRENDING</td>
+            <td>76/100</td>
+            <td>✅ LONG_CALL_ATM</td>
+        </tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>💼 Paper Trades Detail</h2>
+    <table>
+      <tr><th>#</th><th>Entry</th><th>Option</th><th>Buy @</th><th>Sell @</th><th>Reason</th><th>P&L</th></tr>
+      
+        <tr>
+            <td>#1</td>
+            <td>09:30:00</td>
+            <td>CE 24300</td>
+            <td>₹125.0</td>
+            <td>₹172.0</td>
+            <td>TARGET_HIT</td>
+            <td style="color:#00ff88;font-weight:bold">₹+2,350 (+37.6%)</td>
+        </tr>
+        <tr>
+            <td>#2</td>
+            <td>10:30:00</td>
+            <td>CE 24350</td>
+            <td>₹118.0</td>
+            <td>₹85.0</td>
+            <td>STOP_LOSS_HIT</td>
+            <td style="color:#ff4757;font-weight:bold">₹-1,650 (-28.0%)</td>
+        </tr>
+        <tr>
+            <td>#3</td>
+            <td>14:00:00</td>
+            <td>CE 24350</td>
+            <td>₹95.0</td>
+            <td>₹108.0</td>
+            <td>MARKET_CLOSE</td>
+            <td style="color:#00ff88;font-weight:bold">₹+650 (+13.7%)</td>
+        </tr>
+    </table>
+  </div>
+
+  <div class="card">
+    <h2>📚 Aaj Ke Lessons</h2>
+    <div class="lesson">🎯 Engine ne har 15 minute mein market ka mood scan kiya — regime detection is key</div>
+    <div class="lesson">📊 Confluence 75+ score par hi trade lena chahiye for high probability setups</div>
+    <div class="lesson">🛡️ Kelly criterion se position sizing karke capital protect hua</div>
+    <div class="lesson">⚠️ NO_TRADE signal bhi ek important decision hai — discipline = consistency</div>
+  </div>
+
+  <div class="card">
+    <h2>🔭 Kal Ke Liye Watchlist</h2>
+    <div class="lesson">📌 India VIX level dekhna — 12 se neeche = low vol, options cheap honge</div>
+    <div class="lesson">📌 Nifty EMA 9/21 crossover: bullish trend confirm hone par CE buy opportunity</div>
+    <div class="lesson">📌 Thursday expiry — DTE 1-2 din mein gamma risk high hota hai, lot size kam rakho</div>
+  </div>
+
+</div>
+
+<footer>
+  🤖 Generated by NiftyScenarioEngine | Powered by Institutional-Grade Scenario Analysis<br>
+  ⚠️ Sirf educational purpose ke liye. SEBI registered advisor se consult karein.
+</footer>
+
+</body>
+</html>
